@@ -11,5 +11,5 @@ Reading (and viewing) list seems to expand exponentially...
  https://services.github.com/on-demand/
 
 Plus these …  
- https://help.github.com/articles/github-terms-of-service/
+ https://help.github.com/articles/github-terms-of-service/  
  https://help.github.com/articles/github-privacy-statement/
